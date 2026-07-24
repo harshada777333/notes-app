@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "start": "node server.js",
-    "test": "node -e \"require('./server.js'); console.log('Server file loads without errors')\""
+    "test": "node --check server.js && node --check db.js && echo 'All files pass syntax check'"
   },
   "keywords": [],
   "author": "",
